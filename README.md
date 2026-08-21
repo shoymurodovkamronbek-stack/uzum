@@ -1,0 +1,2 @@
+# uzum
+erpga joylash uchun
